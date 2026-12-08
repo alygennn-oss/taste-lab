@@ -1,0 +1,44 @@
+{
+  "version": "0.1",
+  "profile": {
+    "mode": "short|long",
+    "answers": {
+      "questionId": {
+        "value": "option IDs, matrix or confirmed parameter object",
+        "skipped": false
+      }
+    },
+    "preferences": [
+      {
+        "field": "string",
+        "value": "any",
+        "context": "string",
+        "status": "confirmed|supported|tentative|conflicting|unknown",
+        "evidence": [
+          "question ID + answer ID"
+        ],
+        "instruction": "string or null"
+      }
+    ],
+    "references": [
+      {
+        "questionId": "string",
+        "assetId": "string",
+        "sourceUrl": "string or null",
+        "rights": "string or null",
+        "reaction": "like|dislike",
+        "notes": "string or null"
+      }
+    ]
+  },
+  "outputs": [
+    "SKILL.md",
+    "aesthetic-guide.md",
+    "preferences.json",
+    "design-tokens.css",
+    "design-preview.html",
+    "references/reference-notes.md",
+    "references/moodboard.png",
+    "references/ui-style-sheet.png"
+  ]
+}

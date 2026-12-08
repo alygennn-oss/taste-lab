@@ -1,0 +1,2219 @@
+[
+  {
+    "id": "ART-01",
+    "question": "如果家里只能挂一幅风景画，你会选择哪一幅？",
+    "field": "art.landscape",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "atmospheric",
+          "soft_edges",
+          "impressionism"
+        ],
+        "visual": "Monet Water Lilies 1906"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "flat_color",
+          "outline",
+          "ukiyo_e"
+        ],
+        "visual": "Hokusai Red Fuji"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "sublime",
+          "dramatic",
+          "romanticism"
+        ],
+        "visual": "Friedrich Wanderer above the Sea of Fog"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "structured",
+          "geometric",
+          "post_impressionism"
+        ],
+        "visual": "Cezanne Mont Sainte-Victoire"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-02",
+    "question": "哪一种人物肖像更吸引你？",
+    "field": "art.portrait",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "realistic",
+          "restrained"
+        ],
+        "visual": "Vermeer Girl with a Pearl Earring"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "expressive",
+          "saturated",
+          "fauvism"
+        ],
+        "visual": "Matisse Woman with a Hat"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "ornate",
+          "patterned"
+        ],
+        "visual": "Klimt Adele Bloch-Bauer I"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "stylized",
+          "simplified"
+        ],
+        "visual": "Modigliani Jeanne Hebuterne portrait"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-03",
+    "question": "哪一幅抽象艺术作品更吸引你？",
+    "field": "art.abstract",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "geometric",
+          "ordered",
+          "de_stijl"
+        ],
+        "visual": "Mondrian Composition with Red Blue and Yellow"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "dynamic",
+          "geometric",
+          "layered"
+        ],
+        "visual": "Kandinsky Composition VIII"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "atmospheric",
+          "soft_edges",
+          "color_field"
+        ],
+        "visual": "Rothko Orange and Yellow"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "freeform",
+          "layered",
+          "gestural"
+        ],
+        "visual": "Pollock Autumn Rhythm"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-05",
+    "question": "你愿意走进哪一个艺术世界？",
+    "field": "art.world",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "classical",
+          "harmonious"
+        ],
+        "visual": "Botticelli Primavera"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "romantic",
+          "ornate"
+        ],
+        "visual": "Fragonard The Swing"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "mysterious",
+          "unusual"
+        ],
+        "visual": "Böcklin, Isle of the Dead 1880"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "quiet",
+          "introspective",
+          "soft_light"
+        ],
+        "visual": "Corot, The Letter c.1865"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-06",
+    "question": "哪一种线条更让你着迷？",
+    "field": "art.line",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "engraving",
+          "detailed"
+        ],
+        "visual": "Durer Rhinoceros"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "curved",
+          "ornate",
+          "art_nouveau"
+        ],
+        "visual": "Beardsley, Long-haired Woman in Front of Tall Rosebushes 1894"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "line_art",
+          "minimal",
+          "restrained"
+        ],
+        "visual": "Motsurin Jōtō, Plum Blossoms (ink), 15th c."
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "hand_drawn",
+          "playful"
+        ],
+        "visual": "Hokusai, sketch from Hokusai Manga"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-07",
+    "question": "你希望艺术带给你什么？",
+    "field": "art.emotional_goals",
+    "type": "multi",
+    "context": "art",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "宁静与放松",
+        "tags": [
+          "calm"
+        ],
+        "visual": "宁静与放松"
+      },
+      {
+        "id": "B",
+        "label": "想象与浪漫",
+        "tags": [
+          "romantic"
+        ],
+        "visual": "想象与浪漫"
+      },
+      {
+        "id": "C",
+        "label": "震撼与敬畏",
+        "tags": [
+          "sublime"
+        ],
+        "visual": "震撼与敬畏"
+      },
+      {
+        "id": "D",
+        "label": "好奇与探索",
+        "tags": [
+          "curious"
+        ],
+        "visual": "好奇与探索"
+      },
+      {
+        "id": "E",
+        "label": "幽默与惊喜",
+        "tags": [
+          "playful"
+        ],
+        "visual": "幽默与惊喜"
+      },
+      {
+        "id": "F",
+        "label": "怀旧与共鸣",
+        "tags": [
+          "nostalgic"
+        ],
+        "visual": "怀旧与共鸣"
+      },
+      {
+        "id": "G",
+        "label": "纯粹视觉愉悦",
+        "tags": [
+          "visual_pleasure"
+        ],
+        "visual": "纯粹视觉愉悦"
+      },
+      {
+        "id": "H",
+        "label": "思考与反省",
+        "tags": [
+          "reflective"
+        ],
+        "visual": "思考与反省"
+      }
+    ],
+    "maxSelections": 3,
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-08",
+    "question": "你喜欢欣赏的艺术，也是你愿意使用的艺术吗？",
+    "field": "art.pattern_context",
+    "type": "matrix",
+    "context": "context",
+    "weight": 3,
+    "options": [],
+    "visual": "William Morris Strawberry Thief textile",
+    "rows": [
+      "art",
+      "daily_objects",
+      "website"
+    ],
+    "choices": [
+      "dislike",
+      "neutral",
+      "like"
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "DES-01",
+    "question": "你更愿意拥有哪一把椅子？",
+    "field": "design.furniture",
+    "type": "single",
+    "context": "daily_objects",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ornate",
+          "curved",
+          "rococo"
+        ],
+        "visual": "Louis XV chair"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "industrial",
+          "structured",
+          "bauhaus"
+        ],
+        "visual": "Breuer Wassily chair"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "natural",
+          "organic",
+          "scandinavian"
+        ],
+        "visual": "Wegner Wishbone chair"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "playful",
+          "experimental",
+          "memphis"
+        ],
+        "visual": "Peter Shire Bel Air chair"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "DES-02",
+    "question": "哪张海报会让你在街上停下来？",
+    "field": "design.poster",
+    "type": "single",
+    "context": "poster",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ornate",
+          "narrative",
+          "art_nouveau"
+        ],
+        "visual": "Mucha Job poster"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "ordered",
+          "geometric",
+          "swiss"
+        ],
+        "visual": "Muller-Brockmann Beethoven poster"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "expressive",
+          "psychedelic"
+        ],
+        "visual": "Wes Wilson concert poster"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "conceptual",
+          "playful"
+        ],
+        "visual": "Shigeo Fukuda optical illusion poster"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "DES-03",
+    "question": "哪一种建筑让你想亲自体验？",
+    "field": "design.architecture",
+    "type": "single",
+    "context": "architecture",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "geometric",
+          "modernism"
+        ],
+        "visual": "Villa Savoye exterior"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "organic",
+          "ornate"
+        ],
+        "visual": "Casa Batllo exterior"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "minimal",
+          "industrial",
+          "quiet"
+        ],
+        "visual": "Tadao Ando, Church of the Light (interior)"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "sculptural",
+          "experimental"
+        ],
+        "visual": "Guggenheim Bilbao exterior"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "DES-06",
+    "question": "你更认同哪一种设计理念？",
+    "field": "philosophy.design_principles",
+    "type": "multi",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "尽可能简单",
+        "tags": [
+          "minimal"
+        ],
+        "visual": "尽可能简单"
+      },
+      {
+        "id": "B",
+        "label": "让日常更有趣",
+        "tags": [
+          "playful"
+        ],
+        "visual": "让日常更有趣"
+      },
+      {
+        "id": "C",
+        "label": "尊重材料与工艺",
+        "tags": [
+          "craft"
+        ],
+        "visual": "尊重材料与工艺"
+      },
+      {
+        "id": "D",
+        "label": "表达情感与个性",
+        "tags": [
+          "expressive"
+        ],
+        "visual": "表达情感与个性"
+      },
+      {
+        "id": "E",
+        "label": "挑战惯例",
+        "tags": [
+          "experimental"
+        ],
+        "visual": "挑战惯例"
+      },
+      {
+        "id": "F",
+        "label": "让复杂信息清晰",
+        "tags": [
+          "clarity"
+        ],
+        "visual": "让复杂信息清晰"
+      }
+    ],
+    "maxSelections": 2,
+    "allowSkip": true,
+    "assetPolicy": "reference-only; replace with verified open or original asset before public deployment",
+    "prompt_en": null
+  },
+  {
+    "id": "COLOR-02",
+    "question": "哪一组色彩让你觉得最舒服？",
+    "field": "color.palette_affinity",
+    "type": "multi",
+    "context": "general",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "warm"
+        ],
+        "visual": "#E9E0D1 #C5AD92 #9D7863 #665044"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "cool"
+        ],
+        "visual": "#E0E8EE #A6BBCD #718FA9 #3D586E"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "neutral"
+        ],
+        "visual": "#ECECE5 #C5C7BE #81857F #383C3B"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "mixed"
+        ],
+        "visual": "#EFE4DF #C0B3D4 #8BA7BC #D4A08F"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "COLOR-05",
+    "question": "你喜欢大胆色彩占据多少面积？",
+    "field": "color.accent",
+    "type": "playground",
+    "context": "general",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "color.accent_color",
+        "type": "select",
+        "values": [
+          "#244BD6",
+          "#1F8A7A",
+          "#2F6B3F",
+          "#C9D83D",
+          "#E0A91B",
+          "#E85C31",
+          "#D2334A",
+          "#E88FB0",
+          "#A94778",
+          "#6B4FA0"
+        ],
+        "default": "#244BD6"
+      },
+      {
+        "key": "color.accent_ratio_percent",
+        "type": "slider",
+        "min": 0,
+        "max": 40,
+        "step": 5,
+        "default": 15
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "COLOR-06",
+    "question": "你更喜欢哪一种界面基调？",
+    "field": "color.surface_preference",
+    "type": "multi",
+    "context": "ui",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "white_surface"
+        ],
+        "visual": "#FAFAFA"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "cream_surface"
+        ],
+        "visual": "#F1EBDD"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "dark_surface"
+        ],
+        "visual": "#242628"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "cool_surface"
+        ],
+        "visual": "#DFE7EF"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "COMP-01",
+    "question": "哪一种构图让你更愿意停留？",
+    "field": "layout.composition",
+    "type": "single",
+    "context": "general",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "symmetrical"
+        ],
+        "visual": "Centered composition"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "asymmetrical"
+        ],
+        "visual": "Offset balanced composition"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "COMP-02",
+    "question": "你喜欢多少留白？",
+    "field": "layout.whitespace",
+    "type": "playground",
+    "context": "general",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "layout.whitespace_preference",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 55
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "TYPE-01",
+    "question": "哪一家店你最想推门进去？",
+    "field": "typography.display_category",
+    "type": "single",
+    "context": "general",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "serif"
+        ],
+        "visual": "Café menu set in a classic serif"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "sans_serif"
+        ],
+        "visual": "Café menu set in a clean sans-serif"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "monospace"
+        ],
+        "visual": "Café menu set like a monospace receipt"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "handwritten"
+        ],
+        "visual": "Café menu handwritten on a chalkboard"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "TYPE-05",
+    "question": "调整出你最喜欢的阅读节奏",
+    "field": "typography.reading",
+    "type": "playground",
+    "context": "reading",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "typography.body_font",
+        "type": "select",
+        "values": [
+          "Georgia",
+          "Arial"
+        ],
+        "default": "Georgia"
+      },
+      {
+        "key": "typography.font_size_px",
+        "type": "slider",
+        "min": 12,
+        "max": 20,
+        "step": 1,
+        "default": 16
+      },
+      {
+        "key": "typography.line_height",
+        "type": "slider",
+        "min": 1.2,
+        "max": 2,
+        "step": 0.1,
+        "default": 1.6
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "IMG-01",
+    "question": "如果要介绍一个苹果，你喜欢哪一种视觉表达？",
+    "field": "imagery.medium",
+    "type": "single",
+    "context": "general",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "photographic"
+        ],
+        "visual": "Editorial apple photograph"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "botanical"
+        ],
+        "visual": "Botanical apple illustration"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "hand_drawn"
+        ],
+        "visual": "Crayon apple"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "vector"
+        ],
+        "visual": "Geometric vector apple"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "IMG-02",
+    "question": "你喜欢怎样的摄影氛围？",
+    "field": "imagery.lighting",
+    "type": "single",
+    "context": "general",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "hard_light"
+        ],
+        "visual": "White vase hard sunlight"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "soft_light"
+        ],
+        "visual": "White vase diffused light"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "film_grain"
+        ],
+        "visual": "White vase analog film"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "studio_clean"
+        ],
+        "visual": "White vase clean studio"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "FORM-01",
+    "question": "哪一种形态最吸引你？",
+    "field": "form.geometry",
+    "type": "single",
+    "context": "general",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "angular"
+        ],
+        "visual": "Book-shaped lacquer incense box"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "rounded"
+        ],
+        "visual": "Seated puppy netsuke"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "organic"
+        ],
+        "visual": "Frog on a lotus leaf netsuke"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "experimental",
+          "playful"
+        ],
+        "visual": "Incense box of three overlapping jars"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "FORM-02",
+    "question": "你喜欢哪一种材质的视觉效果？",
+    "field": "material.affinities",
+    "type": "multi",
+    "context": "general",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "metallic"
+        ],
+        "visual": "Brushed steel"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "paper"
+        ],
+        "visual": "Handmade paper"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "glass"
+        ],
+        "visual": "Frosted glass"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "wood"
+        ],
+        "visual": "Oak grain"
+      },
+      {
+        "id": "E",
+        "label": "E",
+        "tags": [
+          "matte_plastic"
+        ],
+        "visual": "Matte plastic"
+      },
+      {
+        "id": "F",
+        "label": "F",
+        "tags": [
+          "ceramic"
+        ],
+        "visual": "Unglazed clay"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "FORM-03",
+    "question": "你喜欢完全平滑还是带有肌理的表面？",
+    "field": "material.texture",
+    "type": "playground",
+    "context": "general",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "material.texture_intensity",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 0
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "UI-01",
+    "question": "设计一个你最喜欢的按钮",
+    "field": "components.button",
+    "type": "playground",
+    "context": "ui",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "components.button.variant",
+        "type": "select",
+        "values": [
+          "filled",
+          "outline",
+          "text"
+        ],
+        "default": "filled"
+      },
+      {
+        "key": "components.button.radius_px",
+        "type": "slider",
+        "min": 0,
+        "max": 28,
+        "step": 2,
+        "default": 4
+      },
+      {
+        "key": "components.button.height_px",
+        "type": "slider",
+        "min": 32,
+        "max": 64,
+        "step": 4,
+        "default": 44
+      },
+      {
+        "key": "components.button.arrow",
+        "type": "select",
+        "values": [
+          true,
+          false
+        ],
+        "default": true
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "UI-02",
+    "question": "你喜欢怎样的卡片设计？",
+    "field": "components.card",
+    "type": "playground",
+    "context": "ui",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "components.card.surface",
+        "type": "select",
+        "values": [
+          "flat",
+          "border",
+          "shadow"
+        ],
+        "default": "border"
+      },
+      {
+        "key": "components.card.radius_px",
+        "type": "slider",
+        "min": 0,
+        "max": 32,
+        "step": 4,
+        "default": 4
+      },
+      {
+        "key": "components.card.padding_px",
+        "type": "slider",
+        "min": 8,
+        "max": 32,
+        "step": 4,
+        "default": 16
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "UI-05",
+    "question": "你喜欢怎样的界面分隔方式？",
+    "field": "components.separation_style",
+    "type": "single",
+    "context": "ui",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "whitespace"
+        ],
+        "visual": "A"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "divider"
+        ],
+        "visual": "B"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "card_container"
+        ],
+        "visual": "C"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "surface_color"
+        ],
+        "visual": "D"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "UI-06",
+    "question": "你喜欢怎样的交互动画？",
+    "field": "motion.preference",
+    "type": "single",
+    "context": "ui",
+    "weight": 2,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "no_motion"
+        ],
+        "visual": "Instant"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "subtle_motion"
+        ],
+        "visual": "220ms fade and short translate"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "smooth_motion"
+        ],
+        "visual": "600ms gentle transition"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "playful_motion"
+        ],
+        "visual": "850ms expressive transition"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-01",
+    "question": "漂亮但坐起来不舒服的椅子，你如何评价？",
+    "field": "philosophy.function_vs_beauty",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "美本身就有价值",
+        "tags": [
+          "aesthetic_autonomy"
+        ],
+        "visual": "美本身就有价值"
+      },
+      {
+        "id": "B",
+        "label": "不好用就不是好的椅子设计",
+        "tags": [
+          "functional"
+        ],
+        "visual": "不好用就不是好的椅子设计"
+      },
+      {
+        "id": "C",
+        "label": "艺术品和家具应分别评价",
+        "tags": [
+          "contextual"
+        ],
+        "visual": "艺术品和家具应分别评价"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-02",
+    "question": "喜欢的陶瓷其实是机器批量生产的，你的感受会改变吗？",
+    "field": "philosophy.authenticity",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "不会，外观一样美",
+        "tags": [
+          "visual_priority"
+        ],
+        "visual": "不会，外观一样美"
+      },
+      {
+        "id": "B",
+        "label": "会，制作过程也是欣赏的一部分",
+        "tags": [
+          "process_priority"
+        ],
+        "visual": "会，制作过程也是欣赏的一部分"
+      },
+      {
+        "id": "C",
+        "label": "外观美不变，整体评价改变",
+        "tags": [
+          "separate_value"
+        ],
+        "visual": "外观美不变，整体评价改变"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-03",
+    "question": "了解一幅画背后的故事后被打动，你认为它变美了吗？",
+    "field": "philosophy.meaning",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "故事也是美的一部分",
+        "tags": [
+          "context_meaning"
+        ],
+        "visual": "故事也是美的一部分"
+      },
+      {
+        "id": "B",
+        "label": "意义增加，视觉美没变",
+        "tags": [
+          "formalism"
+        ],
+        "visual": "意义增加，视觉美没变"
+      },
+      {
+        "id": "C",
+        "label": "视觉与意义难以分开",
+        "tags": [
+          "integrated_meaning"
+        ],
+        "visual": "视觉与意义难以分开"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-04",
+    "question": "一个设计让你不舒服但久久难忘，你如何评价？",
+    "field": "philosophy.pleasure_vs_interest",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "挑战就是魅力",
+        "tags": [
+          "challenge"
+        ],
+        "visual": "挑战就是魅力"
+      },
+      {
+        "id": "B",
+        "label": "更希望愉悦舒适",
+        "tags": [
+          "comfort"
+        ],
+        "visual": "更希望愉悦舒适"
+      },
+      {
+        "id": "C",
+        "label": "欣赏但不一定使用",
+        "tags": [
+          "appreciation_only"
+        ],
+        "visual": "欣赏但不一定使用"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-05",
+    "question": "面对有手工痕迹、不完全对称的物件，你怎么看？",
+    "field": "philosophy.imperfection",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "不完美更有生命力",
+        "tags": [
+          "imperfection"
+        ],
+        "visual": "不完美更有生命力"
+      },
+      {
+        "id": "B",
+        "label": "更欣赏精准形式",
+        "tags": [
+          "precision"
+        ],
+        "visual": "更欣赏精准形式"
+      },
+      {
+        "id": "C",
+        "label": "有意的细节可以美，但粗糙不等于美",
+        "tags": [
+          "intentional_imperfection"
+        ],
+        "visual": "有意的细节可以美，但粗糙不等于美"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "PHIL-06",
+    "question": "一个好用但与其他产品相似的设计，需要怎样改变？",
+    "field": "philosophy.originality",
+    "type": "single",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "保持现状",
+        "tags": [
+          "stability"
+        ],
+        "visual": "保持现状"
+      },
+      {
+        "id": "B",
+        "label": "结构不变，加入独特细节",
+        "tags": [
+          "subtle_innovation"
+        ],
+        "visual": "结构不变，加入独特细节"
+      },
+      {
+        "id": "C",
+        "label": "探索鲜明个性的表达",
+        "tags": [
+          "experimental"
+        ],
+        "visual": "探索鲜明个性的表达"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "NEG-01",
+    "question": "哪些网站设计让你失去兴趣？",
+    "field": "boundaries.disliked_references",
+    "type": "multi",
+    "context": "website",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "gradient_reference"
+        ],
+        "visual": "Gradient glass SaaS"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "corporate_reference"
+        ],
+        "visual": "Corporate stock-photo site"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "ornate_reference"
+        ],
+        "visual": "Ornate black gold site"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "minimal_reference"
+        ],
+        "visual": "Extremely minimal site"
+      },
+      {
+        "id": "E",
+        "label": "E",
+        "tags": [
+          "experimental_reference"
+        ],
+        "visual": "Dense experimental site"
+      },
+      {
+        "id": "F",
+        "label": "F",
+        "tags": [
+          "cute_reference"
+        ],
+        "visual": "Pastel bubbly site"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "NEG-02",
+    "question": "哪些设计特征希望 AI 默认避免？",
+    "field": "boundaries.avoid_features",
+    "type": "multi",
+    "context": "general",
+    "weight": 3,
+    "options": [
+      {
+        "id": "A",
+        "label": "过多渐变",
+        "tags": [
+          "excess_gradients"
+        ],
+        "visual": "过多渐变"
+      },
+      {
+        "id": "B",
+        "label": "过多圆角",
+        "tags": [
+          "excess_rounding"
+        ],
+        "visual": "过多圆角"
+      },
+      {
+        "id": "C",
+        "label": "卡片过多",
+        "tags": [
+          "card_heavy"
+        ],
+        "visual": "卡片过多"
+      },
+      {
+        "id": "D",
+        "label": "过度阴影",
+        "tags": [
+          "excess_shadows"
+        ],
+        "visual": "过度阴影"
+      },
+      {
+        "id": "E",
+        "label": "字体没有个性",
+        "tags": [
+          "generic_fonts"
+        ],
+        "visual": "字体没有个性"
+      },
+      {
+        "id": "F",
+        "label": "过于鲜艳",
+        "tags": [
+          "excess_saturation"
+        ],
+        "visual": "过于鲜艳"
+      },
+      {
+        "id": "G",
+        "label": "过于灰暗",
+        "tags": [
+          "excess_muting"
+        ],
+        "visual": "过于灰暗"
+      },
+      {
+        "id": "H",
+        "label": "装饰过多",
+        "tags": [
+          "excess_ornament"
+        ],
+        "visual": "装饰过多"
+      },
+      {
+        "id": "I",
+        "label": "缺少细节",
+        "tags": [
+          "too_sparse"
+        ],
+        "visual": "缺少细节"
+      },
+      {
+        "id": "J",
+        "label": "过于模板化",
+        "tags": [
+          "template_like"
+        ],
+        "visual": "过于模板化"
+      },
+      {
+        "id": "K",
+        "label": "过于混乱",
+        "tags": [
+          "chaotic"
+        ],
+        "visual": "过于混乱"
+      },
+      {
+        "id": "L",
+        "label": "无意义动画",
+        "tags": [
+          "gratuitous_motion"
+        ],
+        "visual": "无意义动画"
+      },
+      {
+        "id": "M",
+        "label": "不自然图片",
+        "tags": [
+          "unnatural_imagery"
+        ],
+        "visual": "不自然图片"
+      },
+      {
+        "id": "N",
+        "label": "过度复古",
+        "tags": [
+          "excess_retro"
+        ],
+        "visual": "过度复古"
+      },
+      {
+        "id": "O",
+        "label": "过度科技化",
+        "tags": [
+          "excess_tech"
+        ],
+        "visual": "过度科技化"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "NEG-03",
+    "question": "你的审美禁区有多严格？",
+    "field": "boundaries.strictness",
+    "type": "matrix",
+    "context": "general",
+    "weight": 3,
+    "options": [],
+    "rows": [
+      "gradients",
+      "large_radius",
+      "decorative_illustration",
+      "strong_color_contrast",
+      "experimental_layout",
+      "complex_motion"
+    ],
+    "choices": [
+      "never",
+      "avoid",
+      "conditional",
+      "like"
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "CTX-01",
+    "question": "你希望自己的个人网站是什么样的？",
+    "field": "contexts.personal_website",
+    "type": "single",
+    "context": "personal_website",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "editorial"
+        ],
+        "visual": "Personal magazine"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "experimental"
+        ],
+        "visual": "Creative lab"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "catalog"
+        ],
+        "visual": "Clean portfolio archive"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "immersive"
+        ],
+        "visual": "Atmospheric personal world"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "CTX-02",
+    "question": "如果这是每天用的任务管理工具，你更喜欢哪种？",
+    "field": "contexts.utility_app",
+    "type": "single",
+    "context": "utility_app",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "minimal"
+        ],
+        "visual": "Minimal list"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "warm_editorial"
+        ],
+        "visual": "Warm editorial list"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "soft_components"
+        ],
+        "visual": "Soft component interface"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "dark_professional"
+        ],
+        "visual": "Dark professional interface"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "CTX-03",
+    "question": "如果要做一份 PPT，你更喜欢哪种视觉语言？",
+    "field": "contexts.presentation",
+    "type": "single",
+    "context": "presentation",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "structured"
+        ],
+        "visual": "Same slide: Swiss grid, big number"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "editorial"
+        ],
+        "visual": "Same slide: editorial, picture and quote"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "illustrative"
+        ],
+        "visual": "Same slide: playful, bright and rounded"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "immersive"
+        ],
+        "visual": "Same slide: full-bleed cinematic photo"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "CTX-04",
+    "question": "不同场景下你希望表达多少个性？",
+    "field": "contexts.expression_intensity",
+    "type": "playground",
+    "context": "context",
+    "weight": 3,
+    "options": [],
+    "controls": [
+      {
+        "key": "contexts.personal_website.expression_intensity",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 50
+      },
+      {
+        "key": "contexts.utility_app.expression_intensity",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 50
+      },
+      {
+        "key": "contexts.presentation.expression_intensity",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 50
+      },
+      {
+        "key": "contexts.social_poster.expression_intensity",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "default": 50
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "original controlled specimen preferred",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-09",
+    "question": "哪一幅静物你会多看一会儿？",
+    "field": "art.still_life",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ornate",
+          "detailed",
+          "classical"
+        ],
+        "visual": "Haverman, A Vase of Flowers 1716"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "restrained",
+          "quiet",
+          "minimal"
+        ],
+        "visual": "Raphaelle Peale, Still Life with Cake 1818"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "expressive",
+          "saturated",
+          "gestural"
+        ],
+        "visual": "Van Gogh, Sunflowers 1887"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "atmospheric",
+          "soft_edges",
+          "mysterious"
+        ],
+        "visual": "Redon, Vase of Flowers (Pink Background) c.1906"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "COMP-06",
+    "question": "同一篇文章，哪一种内页你最想读下去？",
+    "field": "layout.editorial_spread",
+    "type": "single",
+    "context": "general",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "classic",
+          "editorial",
+          "ordered"
+        ],
+        "visual": "Classic two-column spread with drop cap and side picture"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "immersive",
+          "atmospheric"
+        ],
+        "visual": "Large opening picture, text in three columns below"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "whitespace",
+          "text_led",
+          "restrained"
+        ],
+        "visual": "One narrow column with wide margins, small inline picture"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "expressive_type",
+          "asymmetrical"
+        ],
+        "visual": "Oversized headline on the left, asymmetric text and picture"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-10",
+    "question": "哪一个房间你最想走进去？",
+    "field": "art.interior",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "quiet",
+          "restrained",
+          "introspective"
+        ],
+        "visual": "Hammershøi, Moonlight, Strandgade 30"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "soft_light",
+          "classical",
+          "harmonious"
+        ],
+        "visual": "Vermeer, Young Woman with a Water Pitcher"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "ornate",
+          "detailed",
+          "historical"
+        ],
+        "visual": "Interior of a Drawing Room, 1838"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "expressive",
+          "saturated",
+          "flat_color"
+        ],
+        "visual": "Van Gogh, The Bedroom"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-11",
+    "question": "哪一条街你最想走一走？",
+    "field": "art.city",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "structured",
+          "realistic",
+          "ordered"
+        ],
+        "visual": "Caillebotte, Paris Street; Rainy Day"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "atmospheric",
+          "impressionism",
+          "soft_edges"
+        ],
+        "visual": "Pissarro, Boulevard Montmartre on a Winter Morning"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "flat_color",
+          "harmonious",
+          "nostalgic"
+        ],
+        "visual": "Hiroshige, Suruga Street"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "expressive",
+          "dynamic",
+          "saturated"
+        ],
+        "visual": "Boccioni, The City Rises"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "COMP-07",
+    "question": "哪一本杂志你会先拿起来？",
+    "field": "design.magazine",
+    "type": "single",
+    "context": "design",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ornate",
+          "art_nouveau",
+          "patterned"
+        ],
+        "visual": "Jugend cover, 1896"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "classic",
+          "editorial",
+          "playful"
+        ],
+        "visual": "The New Yorker first cover, 1925"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "experimental",
+          "expressive_type",
+          "structured"
+        ],
+        "visual": "Merz no. 1, 1923"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "DES-07",
+    "question": "哪一件你想放在桌上每天用？",
+    "field": "design.tableware",
+    "type": "single",
+    "context": "design",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ornate",
+          "rococo",
+          "detailed"
+        ],
+        "visual": "Sèvres painted cup and saucer, 1794"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "playful",
+          "expressive"
+        ],
+        "visual": "Thomas Webb owl jug, c.1879"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "geometric",
+          "metallic",
+          "industrial"
+        ],
+        "visual": "Christopher Dresser traveling tea set, c.1879"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "restrained",
+          "minimal",
+          "quiet"
+        ],
+        "visual": "Ding ware white bowl, 12th–13th c."
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  },
+  {
+    "id": "ART-12",
+    "question": "哪一幅字你看着最舒服？",
+    "field": "art.calligraphy",
+    "type": "single",
+    "context": "art",
+    "weight": 1,
+    "options": [
+      {
+        "id": "A",
+        "label": "A",
+        "tags": [
+          "ordered",
+          "structured",
+          "classic"
+        ],
+        "visual": "Weng Tonghe, regular-script couplet"
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "tags": [
+          "expressive",
+          "gestural",
+          "freeform"
+        ],
+        "visual": "Soejima Taneomi, cursive script"
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "tags": [
+          "classical",
+          "historical",
+          "harmonious"
+        ],
+        "visual": "Zheng Fu, clerical script, 1691"
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "tags": [
+          "natural",
+          "handwritten",
+          "organic"
+        ],
+        "visual": "Liang Tongshu, running-script couplet"
+      }
+    ],
+    "allowSkip": true,
+    "assetPolicy": "verified public-domain asset (see assets.ts)",
+    "prompt_en": null
+  }
+]

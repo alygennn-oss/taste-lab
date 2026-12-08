@@ -1,0 +1,23 @@
+{
+  "weights": {
+    "holistic": 1,
+    "controlled": 2,
+    "explicit": 3
+  },
+  "states": [
+    "confirmed",
+    "supported",
+    "tentative",
+    "conflicting",
+    "unknown"
+  ],
+  "rules": [
+    "Keep evidence by field and context; never sum unrelated fields.",
+    "Do not treat unselected options as dislike.",
+    "Only save playground values after explicit confirmation, mark unchanged defaults as accepted specimen values not general rules.",
+    "Two distinct compatible answers support a tentative cross-field inference; conflicting context stays separate.",
+    "Normalize archetype evidence by available opportunities; use only descriptive result, no accuracy percentage.",
+    "Explicit avoid rules apply within scope; accessibility and project requirements take priority.",
+    "Never infer every tag of a disliked reference as prohibited."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "types": {
+    "The Rationalist": [
+      "ordered",
+      "structured",
+      "geometric",
+      "clarity"
+    ],
+    "The Poet": [
+      "atmospheric",
+      "romantic",
+      "soft_light",
+      "reflective"
+    ],
+    "The Rebel": [
+      "experimental",
+      "freeform",
+      "challenge",
+      "expressive_type"
+    ],
+    "The Collector": [
+      "historical",
+      "nostalgic",
+      "engraving",
+      "classical"
+    ],
+    "The Purist": [
+      "minimal",
+      "restrained",
+      "no_ornament",
+      "whitespace"
+    ],
+    "The Naturalist": [
+      "natural",
+      "organic",
+      "wood",
+      "handmade"
+    ],
+    "The Maximalist": [
+      "ornate",
+      "layered",
+      "patterned",
+      "multicolor"
+    ],
+    "The Futurist": [
+      "industrial",
+      "metallic",
+      "sculptural",
+      "glass"
+    ]
+  },
+  "policy": "Use only if multiple independent supporting answers; otherwise mixed or insufficient evidence; no forced pair."
+}
